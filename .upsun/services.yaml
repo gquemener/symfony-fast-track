@@ -1,6 +1,7 @@
+applications:
+  guestbook:
+    relationships:
+      database:
 
-database:
-    type: postgresql:16
-    disk: 1024
-
-
+services:
+  type: postgresql:18
