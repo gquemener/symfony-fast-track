@@ -9,7 +9,7 @@ applications:
 
 services:
   database:
-    type: postgresql:18
+    type: postgresql:16
 
 routes:
   "https://{default}/":
