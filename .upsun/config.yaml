@@ -1,3 +1,16 @@
+applications:
+  guestbook:
+    relationships:
+      database:
+
+services:
+  type: postgresql:18
+
 routes:
-  "https://{all}/": { type: upstream, upstream: "app:http" }
-  "http://{all}/": { type: redirect, to: "https://{all}/" }
+  "https://{default}/":
+    type: upstream
+    upstream: "myapp:http"
+
+  "https://www.{default}/":
+    type: redirect
+    to: "https://{default}/"

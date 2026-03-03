@@ -1,7 +1,0 @@
-applications:
-  guestbook:
-    relationships:
-      database:
-
-services:
-  type: postgresql:18
