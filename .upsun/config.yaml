@@ -1,10 +1,15 @@
 applications:
   guestbook:
+    type: 'php:8.5'
+    dependencies:
+      php:
+        composer/composer: '^2'
     relationships:
       database:
 
 services:
-  type: postgresql:18
+  database:
+    type: postgresql:18
 
 routes:
   "https://{default}/":
