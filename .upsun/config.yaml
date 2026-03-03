@@ -14,7 +14,7 @@ services:
 routes:
   "https://{default}/":
     type: upstream
-    upstream: "myapp:http"
+    upstream: "guestbook:http"
 
   "https://www.{default}/":
     type: redirect
